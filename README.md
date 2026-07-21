@@ -250,10 +250,3 @@ The analysis data should not contain names, email addresses, street addresses, o
 
 Because some files contain geographic and survey information, any public use or redistribution should comply with the study’s informed-consent, ethics-approval, and data-sharing requirements.
 
-## Paper
-
-The current manuscript is available at:
-
-```text
-paper/Chap_3_24_paper.pdf
-```
