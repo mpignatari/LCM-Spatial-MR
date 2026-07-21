@@ -257,15 +257,3 @@ The current manuscript is available at:
 ```text
 paper/Chap_3_24_paper.pdf
 ```
-
-## Authors
-
-Marcelo Pignatari  
-Claudia Bazzani
-
-## Citation
-
-If you use this repository, please cite:
-
-Pignatari, M., and Bazzani, C. (2026). *LCM-Spatial-MR: Oregon Marine Reserves*. GitHub repository.  
-https://github.com/mpignatari/LCM-Spatial-MR
