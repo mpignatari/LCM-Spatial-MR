@@ -1,0 +1,9 @@
+"class","model","AIC_thinplate","AIC_tensor","dAIC_tensor_minus_tp","edf_thinplate","edf_tensor"
+"C1 Pragmatists","raw",1885.74,1887.56,1.82,2,3
+"C1 Pragmatists","beyond_tt",1886.18,1888.16,1.98,3,4
+"C2 Environmentalists","raw",2282.95,2284.95,2,2,3
+"C2 Environmentalists","beyond_tt",2281.47,2283.31,1.83,3,4
+"C3 Status quo","raw",2101.61,2103.43,1.82,2,3
+"C3 Status quo","beyond_tt",2102.25,2104.22,1.97,3,4
+"C4 Strong status quo (small)","raw",2189,2190.53,1.53,2,3
+"C4 Strong status quo (small)","beyond_tt",2174.84,2176.79,1.95,3,4

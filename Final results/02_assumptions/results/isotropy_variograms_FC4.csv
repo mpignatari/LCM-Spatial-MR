@@ -1,0 +1,401 @@
+"class","outcome","direction","dist","gamma","np"
+"C1 Pragmatists","raw","N-S",9.06861151825322,8.38946044564945,1653
+"C1 Pragmatists","raw","N-S",21.5236442696193,8.87288044238564,1563
+"C1 Pragmatists","raw","N-S",37.3255702412745,10.8934345207571,787
+"C1 Pragmatists","raw","N-S",51.8120071947177,12.0227665106361,639
+"C1 Pragmatists","raw","N-S",67.0333999630336,10.337634312881,875
+"C1 Pragmatists","raw","N-S",82.552323688223,8.4237241405022,724
+"C1 Pragmatists","raw","N-S",97.063003388704,8.64795889019808,792
+"C1 Pragmatists","raw","N-S",111.202638037443,11.0701885925231,859
+"C1 Pragmatists","raw","N-S",126.382911793951,9.81667530824621,540
+"C1 Pragmatists","raw","N-S",142.010307787748,8.8494055481883,619
+"C1 Pragmatists","raw","NE-SW",8.59637807093073,7.87955286841545,1443
+"C1 Pragmatists","raw","NE-SW",21.2198859476763,8.8829395957389,1485
+"C1 Pragmatists","raw","NE-SW",36.6409438833561,10.3261227589089,991
+"C1 Pragmatists","raw","NE-SW",53.84232189305,8.30650001135908,1570
+"C1 Pragmatists","raw","NE-SW",67.468331655079,8.13602460469642,3003
+"C1 Pragmatists","raw","NE-SW",81.0473527181986,8.5655336796924,2057
+"C1 Pragmatists","raw","NE-SW",98.1622657162584,10.8539695629756,1564
+"C1 Pragmatists","raw","NE-SW",111.441519203432,11.5913413594071,1260
+"C1 Pragmatists","raw","NE-SW",126.115544878353,8.76119346431569,686
+"C1 Pragmatists","raw","NE-SW",143.309519179827,8.44226272051556,653
+"C1 Pragmatists","raw","E-W",9.23386508494439,8.68270220526805,1691
+"C1 Pragmatists","raw","E-W",21.5385997920497,9.12260865959172,2073
+"C1 Pragmatists","raw","E-W",36.5387333591322,9.50354426604916,814
+"C1 Pragmatists","raw","E-W",53.7945738474106,9.37710562674887,297
+"C1 Pragmatists","raw","E-W",66.1477013512016,11.2021255887977,334
+"C1 Pragmatists","raw","E-W",80.2734499477642,10.2493776423555,179
+"C1 Pragmatists","raw","E-W",99.6927533736256,13.706017653563,254
+"C1 Pragmatists","raw","E-W",113.438109421849,15.6215802732451,470
+"C1 Pragmatists","raw","E-W",126.817168717183,12.3418045684685,387
+"C1 Pragmatists","raw","E-W",142.315698345682,13.33229076749,253
+"C1 Pragmatists","raw","NW-SE",9.31562187554509,8.47736466074709,1838
+"C1 Pragmatists","raw","NW-SE",22.3391341281051,8.81777858853868,2309
+"C1 Pragmatists","raw","NW-SE",36.8826687681582,9.28729844957452,1112
+"C1 Pragmatists","raw","NW-SE",51.7013673465004,10.1401943949961,555
+"C1 Pragmatists","raw","NW-SE",67.1150595024228,10.6615472956526,342
+"C1 Pragmatists","raw","NW-SE",83.186757514838,8.42537193759883,287
+"C1 Pragmatists","raw","NW-SE",97.8865791064261,9.72516865021069,462
+"C1 Pragmatists","raw","NW-SE",112.171224400062,7.6479995154713,347
+"C1 Pragmatists","raw","NW-SE",127.656489036568,10.4199776808724,240
+"C1 Pragmatists","raw","NW-SE",141.616193841938,9.55935262757231,236
+"C1 Pragmatists","raw","omnidirectional",9.07646298293107,8.37763299341033,6625
+"C1 Pragmatists","raw","omnidirectional",21.720533606518,8.92744225348459,7430
+"C1 Pragmatists","raw","omnidirectional",36.8365161427684,9.95401769179416,3704
+"C1 Pragmatists","raw","omnidirectional",53.0256665401834,9.51864131933923,3061
+"C1 Pragmatists","raw","omnidirectional",67.2613762689912,8.97357730203025,4554
+"C1 Pragmatists","raw","omnidirectional",81.529360591012,8.61435152476852,3247
+"C1 Pragmatists","raw","omnidirectional",97.9639456927576,10.3512852337022,3072
+"C1 Pragmatists","raw","omnidirectional",111.777488612254,11.6179770688433,2936
+"C1 Pragmatists","raw","omnidirectional",126.539577883222,10.0314389608096,1853
+"C1 Pragmatists","raw","omnidirectional",142.483128888812,9.43762429023693,1761
+"C2 Environmentalists","raw","N-S",9.06861151825322,26.558017854918,1653
+"C2 Environmentalists","raw","N-S",21.5236442696193,29.4329637166283,1563
+"C2 Environmentalists","raw","N-S",37.3255702412745,29.815447636105,787
+"C2 Environmentalists","raw","N-S",51.8120071947177,33.7482989273882,639
+"C2 Environmentalists","raw","N-S",67.0333999630336,30.3652564984413,875
+"C2 Environmentalists","raw","N-S",82.552323688223,28.9768371056959,724
+"C2 Environmentalists","raw","N-S",97.063003388704,34.3660879418704,792
+"C2 Environmentalists","raw","N-S",111.202638037443,38.1339809914568,859
+"C2 Environmentalists","raw","N-S",126.382911793951,36.4321720553844,540
+"C2 Environmentalists","raw","N-S",142.010307787748,26.3873882509248,619
+"C2 Environmentalists","raw","NE-SW",8.59637807093073,26.032859217517,1443
+"C2 Environmentalists","raw","NE-SW",21.2198859476763,27.4502033073979,1485
+"C2 Environmentalists","raw","NE-SW",36.6409438833561,29.7555336805519,991
+"C2 Environmentalists","raw","NE-SW",53.84232189305,25.6687632091395,1570
+"C2 Environmentalists","raw","NE-SW",67.468331655079,27.6783855666892,3003
+"C2 Environmentalists","raw","NE-SW",81.0473527181986,28.0722243008683,2057
+"C2 Environmentalists","raw","NE-SW",98.1622657162584,30.02585655382,1564
+"C2 Environmentalists","raw","NE-SW",111.441519203432,32.4258228705825,1260
+"C2 Environmentalists","raw","NE-SW",126.115544878353,33.0444130640555,686
+"C2 Environmentalists","raw","NE-SW",143.309519179827,32.6568869391317,653
+"C2 Environmentalists","raw","E-W",9.23386508494439,28.4582355786102,1691
+"C2 Environmentalists","raw","E-W",21.5385997920497,26.2785701719225,2073
+"C2 Environmentalists","raw","E-W",36.5387333591322,30.3639196318782,814
+"C2 Environmentalists","raw","E-W",53.7945738474106,29.9737326181932,297
+"C2 Environmentalists","raw","E-W",66.1477013512016,39.2052149336791,334
+"C2 Environmentalists","raw","E-W",80.2734499477642,35.1079985323468,179
+"C2 Environmentalists","raw","E-W",99.6927533736256,36.0934378032686,254
+"C2 Environmentalists","raw","E-W",113.438109421849,51.1684331441196,470
+"C2 Environmentalists","raw","E-W",126.817168717183,40.5143272115524,387
+"C2 Environmentalists","raw","E-W",142.315698345682,30.0225812668753,253
+"C2 Environmentalists","raw","NW-SE",9.31562187554509,27.6103548371465,1838
+"C2 Environmentalists","raw","NW-SE",22.3391341281051,28.3176460685647,2309
+"C2 Environmentalists","raw","NW-SE",36.8826687681582,34.2428830189666,1112
+"C2 Environmentalists","raw","NW-SE",51.7013673465004,43.2391460513879,555
+"C2 Environmentalists","raw","NW-SE",67.1150595024228,41.1269823141334,342
+"C2 Environmentalists","raw","NW-SE",83.186757514838,50.195970260071,287
+"C2 Environmentalists","raw","NW-SE",97.8865791064261,34.3738454730657,462
+"C2 Environmentalists","raw","NW-SE",112.171224400062,29.9353282343639,347
+"C2 Environmentalists","raw","NW-SE",127.656489036568,31.0019193161916,240
+"C2 Environmentalists","raw","NW-SE",141.616193841938,36.7679790316377,236
+"C2 Environmentalists","raw","omnidirectional",9.07646298293107,27.2206079877979,6625
+"C2 Environmentalists","raw","omnidirectional",21.720533606518,27.8099858599309,7430
+"C2 Environmentalists","raw","omnidirectional",36.8365161427684,31.2491381383589,3704
+"C2 Environmentalists","raw","omnidirectional",53.0256665401834,30.9588519761756,3061
+"C2 Environmentalists","raw","omnidirectional",67.2613762689912,30.0500134018854,4554
+"C2 Environmentalists","raw","omnidirectional",81.529360591012,30.6172992464861,3247
+"C2 Environmentalists","raw","omnidirectional",97.9639456927576,32.3004007521883,3072
+"C2 Environmentalists","raw","omnidirectional",111.777488612254,36.8018899739973,2936
+"C2 Environmentalists","raw","omnidirectional",126.539577883222,35.3272237121459,1853
+"C2 Environmentalists","raw","omnidirectional",142.483128888812,30.625608523885,1761
+"C3 Status quo","raw","N-S",9.06861151825322,17.2677739581047,1653
+"C3 Status quo","raw","N-S",21.5236442696193,19.4212148483103,1563
+"C3 Status quo","raw","N-S",37.3255702412745,19.2941467093637,787
+"C3 Status quo","raw","N-S",51.8120071947177,22.5287773457927,639
+"C3 Status quo","raw","N-S",67.0333999630336,16.2425408797737,875
+"C3 Status quo","raw","N-S",82.552323688223,16.779081383861,724
+"C3 Status quo","raw","N-S",97.063003388704,19.5333237607677,792
+"C3 Status quo","raw","N-S",111.202638037443,20.1337885368848,859
+"C3 Status quo","raw","N-S",126.382911793951,20.9293653069451,540
+"C3 Status quo","raw","N-S",142.010307787748,16.3194511650271,619
+"C3 Status quo","raw","NE-SW",8.59637807093073,17.6692342447184,1443
+"C3 Status quo","raw","NE-SW",21.2198859476763,16.8232065798536,1485
+"C3 Status quo","raw","NE-SW",36.6409438833561,16.0278578874753,991
+"C3 Status quo","raw","NE-SW",53.84232189305,15.1517554188822,1570
+"C3 Status quo","raw","NE-SW",67.468331655079,16.4465590089547,3003
+"C3 Status quo","raw","NE-SW",81.0473527181986,18.0221693019282,2057
+"C3 Status quo","raw","NE-SW",98.1622657162584,18.2208672023803,1564
+"C3 Status quo","raw","NE-SW",111.441519203432,18.8249357072632,1260
+"C3 Status quo","raw","NE-SW",126.115544878353,21.0228187223115,686
+"C3 Status quo","raw","NE-SW",143.309519179827,24.2867235797183,653
+"C3 Status quo","raw","E-W",9.23386508494439,18.4306750712524,1691
+"C3 Status quo","raw","E-W",21.5385997920497,16.8606752879834,2073
+"C3 Status quo","raw","E-W",36.5387333591322,18.3112598104763,814
+"C3 Status quo","raw","E-W",53.7945738474106,19.0355566030731,297
+"C3 Status quo","raw","E-W",66.1477013512016,22.0441560181508,334
+"C3 Status quo","raw","E-W",80.2734499477642,18.1872969208973,179
+"C3 Status quo","raw","E-W",99.6927533736256,19.6547773980323,254
+"C3 Status quo","raw","E-W",113.438109421849,22.9275793803744,470
+"C3 Status quo","raw","E-W",126.817168717183,19.2962154518206,387
+"C3 Status quo","raw","E-W",142.315698345682,20.9170525934446,253
+"C3 Status quo","raw","NW-SE",9.31562187554509,17.5629484010835,1838
+"C3 Status quo","raw","NW-SE",22.3391341281051,18.1198665238785,2309
+"C3 Status quo","raw","NW-SE",36.8826687681582,21.5336799745979,1112
+"C3 Status quo","raw","NW-SE",51.7013673465004,23.3453060375418,555
+"C3 Status quo","raw","NW-SE",67.1150595024228,18.4791344174673,342
+"C3 Status quo","raw","NW-SE",83.186757514838,19.0147033463171,287
+"C3 Status quo","raw","NW-SE",97.8865791064261,19.2983594145598,462
+"C3 Status quo","raw","NW-SE",112.171224400062,19.2599693868051,347
+"C3 Status quo","raw","NW-SE",127.656489036568,18.9008071739535,240
+"C3 Status quo","raw","NW-SE",141.616193841938,19.6850623992191,236
+"C3 Status quo","raw","omnidirectional",9.07646298293107,17.7339329923856,6625
+"C3 Status quo","raw","omnidirectional",21.720533606518,17.7831456601099,7430
+"C3 Status quo","raw","omnidirectional",36.8365161427684,18.8765977981204,3704
+"C3 Status quo","raw","omnidirectional",53.0256665401834,18.5541816052124,3061
+"C3 Status quo","raw","omnidirectional",67.2613762689912,16.9705428314732,4554
+"C3 Status quo","raw","omnidirectional",81.529360591012,17.8418242024069,3247
+"C3 Status quo","raw","omnidirectional",97.9639456927576,18.8398386170825,3072
+"C3 Status quo","raw","omnidirectional",111.777488612254,19.9160473536557,2936
+"C3 Status quo","raw","omnidirectional",126.539577883222,20.3601403188663,1853
+"C3 Status quo","raw","omnidirectional",142.483128888812,20.3853831919733,1761
+"C4 Strong status quo (small)","raw","N-S",9.06861151825322,17.4467130363812,1653
+"C4 Strong status quo (small)","raw","N-S",21.5236442696193,18.7593964979301,1563
+"C4 Strong status quo (small)","raw","N-S",37.3255702412745,21.540932053669,787
+"C4 Strong status quo (small)","raw","N-S",51.8120071947177,23.2099441026534,639
+"C4 Strong status quo (small)","raw","N-S",67.0333999630336,24.1380977684419,875
+"C4 Strong status quo (small)","raw","N-S",82.552323688223,21.0755421352182,724
+"C4 Strong status quo (small)","raw","N-S",97.063003388704,21.9503564941289,792
+"C4 Strong status quo (small)","raw","N-S",111.202638037443,28.7969187580821,859
+"C4 Strong status quo (small)","raw","N-S",126.382911793951,24.4769649529248,540
+"C4 Strong status quo (small)","raw","N-S",142.010307787748,18.7933559098159,619
+"C4 Strong status quo (small)","raw","NE-SW",8.59637807093073,16.6392410840394,1443
+"C4 Strong status quo (small)","raw","NE-SW",21.2198859476763,19.6043612000163,1485
+"C4 Strong status quo (small)","raw","NE-SW",36.6409438833561,20.9417378745373,991
+"C4 Strong status quo (small)","raw","NE-SW",53.84232189305,20.2419520583434,1570
+"C4 Strong status quo (small)","raw","NE-SW",67.468331655079,18.6242841244476,3003
+"C4 Strong status quo (small)","raw","NE-SW",81.0473527181986,18.4378505624983,2057
+"C4 Strong status quo (small)","raw","NE-SW",98.1622657162584,22.5194370285911,1564
+"C4 Strong status quo (small)","raw","NE-SW",111.441519203432,24.656255937968,1260
+"C4 Strong status quo (small)","raw","NE-SW",126.115544878353,19.3734912885635,686
+"C4 Strong status quo (small)","raw","NE-SW",143.309519179827,16.880124311123,653
+"C4 Strong status quo (small)","raw","E-W",9.23386508494439,18.6134828236155,1691
+"C4 Strong status quo (small)","raw","E-W",21.5385997920497,20.0146160007597,2073
+"C4 Strong status quo (small)","raw","E-W",36.5387333591322,22.9444260511329,814
+"C4 Strong status quo (small)","raw","E-W",53.7945738474106,20.3194737591895,297
+"C4 Strong status quo (small)","raw","E-W",66.1477013512016,26.8391405225132,334
+"C4 Strong status quo (small)","raw","E-W",80.2734499477642,25.6907057453459,179
+"C4 Strong status quo (small)","raw","E-W",99.6927533736256,32.4237984082024,254
+"C4 Strong status quo (small)","raw","E-W",113.438109421849,46.0575627435782,470
+"C4 Strong status quo (small)","raw","E-W",126.817168717183,34.8803533448818,387
+"C4 Strong status quo (small)","raw","E-W",142.315698345682,22.1551548757668,253
+"C4 Strong status quo (small)","raw","NW-SE",9.31562187554509,18.9621329615627,1838
+"C4 Strong status quo (small)","raw","NW-SE",22.3391341281051,20.149806873038,2309
+"C4 Strong status quo (small)","raw","NW-SE",36.8826687681582,23.7552103851445,1112
+"C4 Strong status quo (small)","raw","NW-SE",51.7013673465004,28.4417723115497,555
+"C4 Strong status quo (small)","raw","NW-SE",67.1150595024228,30.1081185959067,342
+"C4 Strong status quo (small)","raw","NW-SE",83.186757514838,25.4469175440775,287
+"C4 Strong status quo (small)","raw","NW-SE",97.8865791064261,18.7677815863472,462
+"C4 Strong status quo (small)","raw","NW-SE",112.171224400062,16.5356085562951,347
+"C4 Strong status quo (small)","raw","NW-SE",127.656489036568,23.7927406122626,240
+"C4 Strong status quo (small)","raw","NW-SE",141.616193841938,22.0703563038706,236
+"C4 Strong status quo (small)","raw","omnidirectional",9.07646298293107,17.9890779428669,6625
+"C4 Strong status quo (small)","raw","omnidirectional",21.720533606518,19.7105809081707,7430
+"C4 Strong status quo (small)","raw","omnidirectional",36.8365161427684,22.35381547349,3704
+"C4 Strong status quo (small)","raw","omnidirectional",53.0256665401834,22.3557943000928,3061
+"C4 Strong status quo (small)","raw","omnidirectional",67.2613762689912,21.1486188553848,4554
+"C4 Strong status quo (small)","raw","omnidirectional",81.529360591012,20.0453504085384,3247
+"C4 Strong status quo (small)","raw","omnidirectional",97.9639456927576,22.6274224429174,3072
+"C4 Strong status quo (small)","raw","omnidirectional",111.777488612254,28.3339054337699,2936
+"C4 Strong status quo (small)","raw","omnidirectional",126.539577883222,24.6717380409856,1853
+"C4 Strong status quo (small)","raw","omnidirectional",142.483128888812,19.006057214436,1761
+"C1 Pragmatists","beyond_tt","N-S",9.06861151825322,8.39079232223815,1653
+"C1 Pragmatists","beyond_tt","N-S",21.5236442696193,8.86110892860978,1563
+"C1 Pragmatists","beyond_tt","N-S",37.3255702412745,10.6656743307964,787
+"C1 Pragmatists","beyond_tt","N-S",51.8120071947177,11.6196012172592,639
+"C1 Pragmatists","beyond_tt","N-S",67.0333999630336,10.1286402375778,875
+"C1 Pragmatists","beyond_tt","N-S",82.552323688223,8.28603369589694,724
+"C1 Pragmatists","beyond_tt","N-S",97.063003388704,8.53512396942706,792
+"C1 Pragmatists","beyond_tt","N-S",111.202638037443,10.9890542879657,859
+"C1 Pragmatists","beyond_tt","N-S",126.382911793951,9.12828880707759,540
+"C1 Pragmatists","beyond_tt","N-S",142.010307787748,8.77340772227658,619
+"C1 Pragmatists","beyond_tt","NE-SW",8.59637807093073,7.84913675458758,1443
+"C1 Pragmatists","beyond_tt","NE-SW",21.2198859476763,8.85464213296082,1485
+"C1 Pragmatists","beyond_tt","NE-SW",36.6409438833561,9.98282424933545,991
+"C1 Pragmatists","beyond_tt","NE-SW",53.84232189305,8.20952772818003,1570
+"C1 Pragmatists","beyond_tt","NE-SW",67.468331655079,8.10540972264241,3003
+"C1 Pragmatists","beyond_tt","NE-SW",81.0473527181986,8.44615415976321,2057
+"C1 Pragmatists","beyond_tt","NE-SW",98.1622657162584,10.6115746845864,1564
+"C1 Pragmatists","beyond_tt","NE-SW",111.441519203432,11.3488903444505,1260
+"C1 Pragmatists","beyond_tt","NE-SW",126.115544878353,8.54784352274126,686
+"C1 Pragmatists","beyond_tt","NE-SW",143.309519179827,8.49244908525024,653
+"C1 Pragmatists","beyond_tt","E-W",9.23386508494439,8.72764440015156,1691
+"C1 Pragmatists","beyond_tt","E-W",21.5385997920497,9.04997994672165,2073
+"C1 Pragmatists","beyond_tt","E-W",36.5387333591322,9.36200836492901,814
+"C1 Pragmatists","beyond_tt","E-W",53.7945738474106,9.14350841332679,297
+"C1 Pragmatists","beyond_tt","E-W",66.1477013512016,10.7059347198812,334
+"C1 Pragmatists","beyond_tt","E-W",80.2734499477642,9.81121009295229,179
+"C1 Pragmatists","beyond_tt","E-W",99.6927533736256,12.5058227044702,254
+"C1 Pragmatists","beyond_tt","E-W",113.438109421849,15.0810699905417,470
+"C1 Pragmatists","beyond_tt","E-W",126.817168717183,12.1419069421952,387
+"C1 Pragmatists","beyond_tt","E-W",142.315698345682,10.8259650240034,253
+"C1 Pragmatists","beyond_tt","NW-SE",9.31562187554509,8.50723944331981,1838
+"C1 Pragmatists","beyond_tt","NW-SE",22.3391341281051,8.77941741206558,2309
+"C1 Pragmatists","beyond_tt","NW-SE",36.8826687681582,9.14943601456009,1112
+"C1 Pragmatists","beyond_tt","NW-SE",51.7013673465004,9.86718388614549,555
+"C1 Pragmatists","beyond_tt","NW-SE",67.1150595024228,10.2649579708753,342
+"C1 Pragmatists","beyond_tt","NW-SE",83.186757514838,7.91143833073635,287
+"C1 Pragmatists","beyond_tt","NW-SE",97.8865791064261,9.09418143251262,462
+"C1 Pragmatists","beyond_tt","NW-SE",112.171224400062,8.39739355322771,347
+"C1 Pragmatists","beyond_tt","NW-SE",127.656489036568,10.2789474000304,240
+"C1 Pragmatists","beyond_tt","NW-SE",141.616193841938,8.83790158376266,236
+"C1 Pragmatists","beyond_tt","omnidirectional",9.07646298293107,8.39109989781248,6625
+"C1 Pragmatists","beyond_tt","omnidirectional",21.720533606518,8.88712517589195,7430
+"C1 Pragmatists","beyond_tt","omnidirectional",36.8365161427684,9.74128298776219,3704
+"C1 Pragmatists","beyond_tt","omnidirectional",53.0256665401834,9.31257522595234,3061
+"C1 Pragmatists","beyond_tt","omnidirectional",67.2613762689912,8.84705828446534,4554
+"C1 Pragmatists","beyond_tt","omnidirectional",81.529360591012,8.43844068679461,3247
+"C1 Pragmatists","beyond_tt","omnidirectional",97.9639456927576,10.0046587823032,3072
+"C1 Pragmatists","beyond_tt","omnidirectional",111.777488612254,11.4922336259859,2936
+"C1 Pragmatists","beyond_tt","omnidirectional",126.539577883222,9.69183053160238,1853
+"C1 Pragmatists","beyond_tt","omnidirectional",142.483128888812,8.97275556933474,1761
+"C2 Environmentalists","beyond_tt","N-S",9.06861151825322,26.521074159612,1653
+"C2 Environmentalists","beyond_tt","N-S",21.5236442696193,29.2621737582127,1563
+"C2 Environmentalists","beyond_tt","N-S",37.3255702412745,29.6657868817019,787
+"C2 Environmentalists","beyond_tt","N-S",51.8120071947177,33.7830997151955,639
+"C2 Environmentalists","beyond_tt","N-S",67.0333999630336,30.9105993112302,875
+"C2 Environmentalists","beyond_tt","N-S",82.552323688223,29.6645094828907,724
+"C2 Environmentalists","beyond_tt","N-S",97.063003388704,34.4779826571566,792
+"C2 Environmentalists","beyond_tt","N-S",111.202638037443,37.7668050085333,859
+"C2 Environmentalists","beyond_tt","N-S",126.382911793951,37.440022215911,540
+"C2 Environmentalists","beyond_tt","N-S",142.010307787748,26.0616340817194,619
+"C2 Environmentalists","beyond_tt","NE-SW",8.59637807093073,25.9948137714208,1443
+"C2 Environmentalists","beyond_tt","NE-SW",21.2198859476763,27.2787505254161,1485
+"C2 Environmentalists","beyond_tt","NE-SW",36.6409438833561,29.6811401103401,991
+"C2 Environmentalists","beyond_tt","NE-SW",53.84232189305,25.7050192050732,1570
+"C2 Environmentalists","beyond_tt","NE-SW",67.468331655079,27.7014467338925,3003
+"C2 Environmentalists","beyond_tt","NE-SW",81.0473527181986,28.3267322241719,2057
+"C2 Environmentalists","beyond_tt","NE-SW",98.1622657162584,30.3270154847842,1564
+"C2 Environmentalists","beyond_tt","NE-SW",111.441519203432,32.1507139317822,1260
+"C2 Environmentalists","beyond_tt","NE-SW",126.115544878353,32.6310953856146,686
+"C2 Environmentalists","beyond_tt","NE-SW",143.309519179827,32.4839590806659,653
+"C2 Environmentalists","beyond_tt","E-W",9.23386508494439,28.3596641861919,1691
+"C2 Environmentalists","beyond_tt","E-W",21.5385997920497,26.3054891538,2073
+"C2 Environmentalists","beyond_tt","E-W",36.5387333591322,30.4635620431509,814
+"C2 Environmentalists","beyond_tt","E-W",53.7945738474106,29.6081714574619,297
+"C2 Environmentalists","beyond_tt","E-W",66.1477013512016,39.1088060718969,334
+"C2 Environmentalists","beyond_tt","E-W",80.2734499477642,34.9304736290881,179
+"C2 Environmentalists","beyond_tt","E-W",99.6927533736256,38.0817020973907,254
+"C2 Environmentalists","beyond_tt","E-W",113.438109421849,51.1581085953608,470
+"C2 Environmentalists","beyond_tt","E-W",126.817168717183,39.5437984607497,387
+"C2 Environmentalists","beyond_tt","E-W",142.315698345682,29.034982998448,253
+"C2 Environmentalists","beyond_tt","NW-SE",9.31562187554509,27.5504464447653,1838
+"C2 Environmentalists","beyond_tt","NW-SE",22.3391341281051,28.2526712114764,2309
+"C2 Environmentalists","beyond_tt","NW-SE",36.8826687681582,34.4371062280475,1112
+"C2 Environmentalists","beyond_tt","NW-SE",51.7013673465004,43.5841649421433,555
+"C2 Environmentalists","beyond_tt","NW-SE",67.1150595024228,40.1694818364525,342
+"C2 Environmentalists","beyond_tt","NW-SE",83.186757514838,47.4128220140278,287
+"C2 Environmentalists","beyond_tt","NW-SE",97.8865791064261,34.1385185464822,462
+"C2 Environmentalists","beyond_tt","NW-SE",112.171224400062,28.3642629105431,347
+"C2 Environmentalists","beyond_tt","NW-SE",127.656489036568,28.1878201411617,240
+"C2 Environmentalists","beyond_tt","NW-SE",141.616193841938,33.3241015955375,236
+"C2 Environmentalists","beyond_tt","omnidirectional",9.07646298293107,27.1613229528043,6625
+"C2 Environmentalists","beyond_tt","omnidirectional",21.720533606518,27.7271088771811,7430
+"C2 Environmentalists","beyond_tt","omnidirectional",36.8365161427684,31.2776419422138,3704
+"C2 Environmentalists","beyond_tt","omnidirectional",53.0256665401834,31.0117998483276,3061
+"C2 Environmentalists","beyond_tt","omnidirectional",67.2613762689912,30.0910239251835,4554
+"C2 Environmentalists","beyond_tt","omnidirectional",81.529360591012,30.6760787645111,3247
+"C2 Environmentalists","beyond_tt","omnidirectional",97.9639456927576,32.6115762968368,3072
+"C2 Environmentalists","beyond_tt","omnidirectional",111.777488612254,36.3890651655837,2936
+"C2 Environmentalists","beyond_tt","omnidirectional",126.539577883222,34.9007394869468,1853
+"C2 Environmentalists","beyond_tt","omnidirectional",142.483128888812,29.8435635726368,1761
+"C3 Status quo","beyond_tt","N-S",9.06861151825322,17.2792482038207,1653
+"C3 Status quo","beyond_tt","N-S",21.5236442696193,19.4657131886821,1563
+"C3 Status quo","beyond_tt","N-S",37.3255702412745,19.266988899213,787
+"C3 Status quo","beyond_tt","N-S",51.8120071947177,22.4195425072275,639
+"C3 Status quo","beyond_tt","N-S",67.0333999630336,16.1514240403159,875
+"C3 Status quo","beyond_tt","N-S",82.552323688223,16.725969999208,724
+"C3 Status quo","beyond_tt","N-S",97.063003388704,19.4087629944008,792
+"C3 Status quo","beyond_tt","N-S",111.202638037443,20.2276183859225,859
+"C3 Status quo","beyond_tt","N-S",126.382911793951,20.5982306490008,540
+"C3 Status quo","beyond_tt","N-S",142.010307787748,16.3158881224314,619
+"C3 Status quo","beyond_tt","NE-SW",8.59637807093073,17.675643397315,1443
+"C3 Status quo","beyond_tt","NE-SW",21.2198859476763,16.8386238127095,1485
+"C3 Status quo","beyond_tt","NE-SW",36.6409438833561,15.9986857382649,991
+"C3 Status quo","beyond_tt","NE-SW",53.84232189305,15.119148305885,1570
+"C3 Status quo","beyond_tt","NE-SW",67.468331655079,16.4534461730927,3003
+"C3 Status quo","beyond_tt","NE-SW",81.0473527181986,17.9896441639231,2057
+"C3 Status quo","beyond_tt","NE-SW",98.1622657162584,18.1532517956641,1564
+"C3 Status quo","beyond_tt","NE-SW",111.441519203432,18.9100016841569,1260
+"C3 Status quo","beyond_tt","NE-SW",126.115544878353,21.0544917834523,686
+"C3 Status quo","beyond_tt","NE-SW",143.309519179827,24.285001588778,653
+"C3 Status quo","beyond_tt","E-W",9.23386508494439,18.4623363191072,1691
+"C3 Status quo","beyond_tt","E-W",21.5385997920497,16.8463931738952,2073
+"C3 Status quo","beyond_tt","E-W",36.5387333591322,18.2600210890227,814
+"C3 Status quo","beyond_tt","E-W",53.7945738474106,19.0620160559525,297
+"C3 Status quo","beyond_tt","E-W",66.1477013512016,22.0011291307961,334
+"C3 Status quo","beyond_tt","E-W",80.2734499477642,18.428475256445,179
+"C3 Status quo","beyond_tt","E-W",99.6927533736256,19.0671378445554,254
+"C3 Status quo","beyond_tt","E-W",113.438109421849,22.7653257423921,470
+"C3 Status quo","beyond_tt","E-W",126.817168717183,19.24883056688,387
+"C3 Status quo","beyond_tt","E-W",142.315698345682,19.8783024596774,253
+"C3 Status quo","beyond_tt","NW-SE",9.31562187554509,17.5822614669104,1838
+"C3 Status quo","beyond_tt","NW-SE",22.3391341281051,18.1558092502408,2309
+"C3 Status quo","beyond_tt","NW-SE",36.8826687681582,21.539688030898,1112
+"C3 Status quo","beyond_tt","NW-SE",51.7013673465004,23.2754266876261,555
+"C3 Status quo","beyond_tt","NW-SE",67.1150595024228,18.5053311729014,342
+"C3 Status quo","beyond_tt","NW-SE",83.186757514838,19.322697007969,287
+"C3 Status quo","beyond_tt","NW-SE",97.8865791064261,19.2312686743747,462
+"C3 Status quo","beyond_tt","NW-SE",112.171224400062,19.7447512459445,347
+"C3 Status quo","beyond_tt","NW-SE",127.656489036568,18.9292540939961,240
+"C3 Status quo","beyond_tt","NW-SE",141.616193841938,19.3833081220095,236
+"C3 Status quo","beyond_tt","omnidirectional",9.07646298293107,17.7516313954767,6625
+"C3 Status quo","beyond_tt","omnidirectional",21.720533606518,17.8027729049899,7430
+"C3 Status quo","beyond_tt","omnidirectional",36.8365161427684,18.8535658982516,3704
+"C3 Status quo","beyond_tt","omnidirectional",53.0256665401834,18.50455115407,3061
+"C3 Status quo","beyond_tt","omnidirectional",67.2613762689912,16.9563889512279,4554
+"C3 Status quo","beyond_tt","omnidirectional",81.529360591012,17.8498957304611,3247
+"C3 Status quo","beyond_tt","omnidirectional",97.9639456927576,18.7146241015827,3072
+"C3 Status quo","beyond_tt","omnidirectional",111.777488612254,20.0113276896499,2936
+"C3 Status quo","beyond_tt","omnidirectional",126.539577883222,20.2691550598221,1853
+"C3 Status quo","beyond_tt","omnidirectional",142.483128888812,20.1938171631742,1761
+"C4 Strong status quo (small)","beyond_tt","N-S",9.06861151825322,17.433832399026,1653
+"C4 Strong status quo (small)","beyond_tt","N-S",21.5236442696193,18.7663359686494,1563
+"C4 Strong status quo (small)","beyond_tt","N-S",37.3255702412745,21.3322725846986,787
+"C4 Strong status quo (small)","beyond_tt","N-S",51.8120071947177,22.9917349241101,639
+"C4 Strong status quo (small)","beyond_tt","N-S",67.0333999630336,24.0116057611997,875
+"C4 Strong status quo (small)","beyond_tt","N-S",82.552323688223,21.1376877312617,724
+"C4 Strong status quo (small)","beyond_tt","N-S",97.063003388704,21.8962414915891,792
+"C4 Strong status quo (small)","beyond_tt","N-S",111.202638037443,28.5037290223392,859
+"C4 Strong status quo (small)","beyond_tt","N-S",126.382911793951,24.8470235397604,540
+"C4 Strong status quo (small)","beyond_tt","N-S",142.010307787748,18.9508018674458,619
+"C4 Strong status quo (small)","beyond_tt","NE-SW",8.59637807093073,16.6279341096436,1443
+"C4 Strong status quo (small)","beyond_tt","NE-SW",21.2198859476763,19.5949109230557,1485
+"C4 Strong status quo (small)","beyond_tt","NE-SW",36.6409438833561,20.8318634164272,991
+"C4 Strong status quo (small)","beyond_tt","NE-SW",53.84232189305,20.1769090169241,1570
+"C4 Strong status quo (small)","beyond_tt","NE-SW",67.468331655079,18.6058303106391,3003
+"C4 Strong status quo (small)","beyond_tt","NE-SW",81.0473527181986,18.3675580529735,2057
+"C4 Strong status quo (small)","beyond_tt","NE-SW",98.1622657162584,22.4277768735599,1564
+"C4 Strong status quo (small)","beyond_tt","NE-SW",111.441519203432,24.4752625562177,1260
+"C4 Strong status quo (small)","beyond_tt","NE-SW",126.115544878353,19.3924396556167,686
+"C4 Strong status quo (small)","beyond_tt","NE-SW",143.309519179827,16.8670471717754,653
+"C4 Strong status quo (small)","beyond_tt","E-W",9.23386508494439,18.6118611349587,1691
+"C4 Strong status quo (small)","beyond_tt","E-W",21.5385997920497,19.9870463075553,2073
+"C4 Strong status quo (small)","beyond_tt","E-W",36.5387333591322,22.9245702577558,814
+"C4 Strong status quo (small)","beyond_tt","E-W",53.7945738474106,20.3504101103619,297
+"C4 Strong status quo (small)","beyond_tt","E-W",66.1477013512016,26.6639576343604,334
+"C4 Strong status quo (small)","beyond_tt","E-W",80.2734499477642,26.0557685724997,179
+"C4 Strong status quo (small)","beyond_tt","E-W",99.6927533736256,31.6045436101248,254
+"C4 Strong status quo (small)","beyond_tt","E-W",113.438109421849,42.5745775545312,470
+"C4 Strong status quo (small)","beyond_tt","E-W",126.817168717183,31.8728332468386,387
+"C4 Strong status quo (small)","beyond_tt","E-W",142.315698345682,21.3574151326863,253
+"C4 Strong status quo (small)","beyond_tt","NW-SE",9.31562187554509,18.9640381068213,1838
+"C4 Strong status quo (small)","beyond_tt","NW-SE",22.3391341281051,20.1274847017821,2309
+"C4 Strong status quo (small)","beyond_tt","NW-SE",36.8826687681582,23.589867953016,1112
+"C4 Strong status quo (small)","beyond_tt","NW-SE",51.7013673465004,28.3656977293886,555
+"C4 Strong status quo (small)","beyond_tt","NW-SE",67.1150595024228,29.6704877919268,342
+"C4 Strong status quo (small)","beyond_tt","NW-SE",83.186757514838,23.4629573191701,287
+"C4 Strong status quo (small)","beyond_tt","NW-SE",97.8865791064261,17.830286198748,462
+"C4 Strong status quo (small)","beyond_tt","NW-SE",112.171224400062,16.0381313926819,347
+"C4 Strong status quo (small)","beyond_tt","NW-SE",127.656489036568,21.8679767781493,240
+"C4 Strong status quo (small)","beyond_tt","NW-SE",141.616193841938,19.4519432587808,236
+"C4 Strong status quo (small)","beyond_tt","omnidirectional",9.07646298293107,17.983515938922,6625
+"C4 Strong status quo (small)","beyond_tt","omnidirectional",21.720533606518,19.6955228817919,7430
+"C4 Strong status quo (small)","beyond_tt","omnidirectional",36.8365161427684,22.226082214742,3704
+"C4 Strong status quo (small)","beyond_tt","omnidirectional",53.0256665401834,22.2660894530106,3061
+"C4 Strong status quo (small)","beyond_tt","omnidirectional",67.2613762689912,21.0664321780005,4554
+"C4 Strong status quo (small)","beyond_tt","omnidirectional",81.529360591012,19.8594407630056,3247
+"C4 Strong status quo (small)","beyond_tt","omnidirectional",97.9639456927576,22.3580770157486,3072
+"C4 Strong status quo (small)","beyond_tt","omnidirectional",111.777488612254,27.5540930159789,2936
+"C4 Strong status quo (small)","beyond_tt","omnidirectional",126.539577883222,23.909178202108,1853
+"C4 Strong status quo (small)","beyond_tt","omnidirectional",142.483128888812,18.591035091857,1761

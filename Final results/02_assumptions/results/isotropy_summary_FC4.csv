@@ -1,0 +1,9 @@
+"class","outcome","N-S","NE-SW","E-W","NW-SE","max_min_ratio"
+"C1 Pragmatists","beyond_tt",1.049,0.963,1.006,0.992,1.089
+"C2 Environmentalists","beyond_tt",1.011,0.939,0.974,1.07,1.139
+"C3 Status quo","beyond_tt",1.054,0.908,0.983,1.057,1.164
+"C4 Strong status quo (small)","beyond_tt",0.966,0.961,1.002,1.062,1.104
+"C1 Pragmatists","raw",1.05,0.966,1.003,0.989,1.087
+"C2 Environmentalists","raw",1.013,0.94,0.974,1.068,1.136
+"C3 Status quo","raw",1.055,0.909,0.984,1.056,1.163
+"C4 Strong status quo (small)","raw",0.968,0.961,1.001,1.062,1.104

@@ -1,0 +1,17 @@
+"class","model","smooth","k_prime","edf","k_index","p_value"
+"C1 Pragmatists","xy","s(x,y)",79,2,1.013,0.54
+"C1 Pragmatists","tt","s(tt)",9,1,0.994,0.395
+"C1 Pragmatists","tt_plus_xy","s(tt)",9,1,0.993,0.4175
+"C1 Pragmatists","tt_plus_xy","s(x,y)",79,2,1.01,0.5875
+"C2 Environmentalists","xy","s(x,y)",79,2,0.991,0.4
+"C2 Environmentalists","tt","s(tt)",9,1,1.024,0.6725
+"C2 Environmentalists","tt_plus_xy","s(tt)",9,1,1.029,0.71
+"C2 Environmentalists","tt_plus_xy","s(x,y)",79,2,0.994,0.375
+"C3 Status quo","xy","s(x,y)",79,2,0.96,0.1375
+"C3 Status quo","tt","s(tt)",9,1,1.038,0.7625
+"C3 Status quo","tt_plus_xy","s(tt)",9,1,1.044,0.7525
+"C3 Status quo","tt_plus_xy","s(x,y)",79,2,0.966,0.1425
+"C4 Strong status quo (small)","xy","s(x,y)",79,2,0.987,0.355
+"C4 Strong status quo (small)","tt","s(tt)",9,1,0.982,0.3625
+"C4 Strong status quo (small)","tt_plus_xy","s(tt)",9,1,0.995,0.44
+"C4 Strong status quo (small)","tt_plus_xy","s(x,y)",79,2,1.006,0.54

@@ -1,0 +1,62 @@
+Respondents: 366  classes: 4 
+Max |posterior - Latent GOLD|: 2.86e-06 
+Class shares: 0.46 0.268 0.197 0.074 
+Located respondents: 366 of 366 
+Unique ZIPs: 144  main k: 8  share of neighbour links within the same ZIP: 0.272 
+
+== Moran's I (permutation p, 999 permutations)
+                        class     outcome   weights   I_raw p_raw I_beyond_tt p_beyond_tt
+               C1 Pragmatists ILR balance k8 (main)  0.0434 0.036     -0.0196       0.783
+               C1 Pragmatists ILR balance        k4  0.0540 0.047     -0.0131       0.584
+               C1 Pragmatists ILR balance       k16  0.0333 0.023     -0.0155       0.799
+               C1 Pragmatists Probability k8 (main)  0.0727 0.004     -0.0232       0.808
+               C1 Pragmatists Probability        k4  0.0928 0.002     -0.0125       0.628
+               C1 Pragmatists Probability       k16  0.0638 0.001     -0.0246       0.942
+               C1 Pragmatists Probability ZIP level  0.0766 0.062     -0.0412       0.750
+         C2 Environmentalists ILR balance k8 (main)  0.0503 0.017      0.0131       0.230
+         C2 Environmentalists ILR balance        k4  0.0512 0.060      0.0216       0.243
+         C2 Environmentalists ILR balance       k16  0.0482 0.002      0.0102       0.191
+         C2 Environmentalists Probability k8 (main)  0.0754 0.001     -0.0078       0.594
+         C2 Environmentalists Probability        k4  0.1022 0.002      0.0223       0.243
+         C2 Environmentalists Probability       k16  0.0814 0.001      0.0043       0.318
+         C2 Environmentalists Probability ZIP level  0.1375 0.006     -0.0335       0.708
+                C3 Status quo ILR balance k8 (main)  0.0166 0.217      0.0113       0.261
+                C3 Status quo ILR balance        k4  0.0382 0.112      0.0292       0.165
+                C3 Status quo ILR balance       k16  0.0149 0.135      0.0117       0.164
+                C3 Status quo Probability k8 (main)  0.0247 0.128     -0.0027       0.490
+                C3 Status quo Probability        k4  0.0535 0.050      0.0209       0.224
+                C3 Status quo Probability       k16  0.0206 0.070     -0.0035       0.480
+                C3 Status quo Probability ZIP level -0.0092 0.502     -0.0199       0.582
+ C4 Strong status quo (small) ILR balance k8 (main)  0.0351 0.060      0.0071       0.350
+ C4 Strong status quo (small) ILR balance        k4  0.0381 0.115      0.0157       0.269
+ C4 Strong status quo (small) ILR balance       k16  0.0270 0.048     -0.0008       0.421
+ C4 Strong status quo (small) Probability k8 (main)  0.0318 0.074     -0.0268       0.858
+ C4 Strong status quo (small) Probability        k4  0.0461 0.078     -0.0173       0.650
+ C4 Strong status quo (small) Probability       k16  0.0143 0.131     -0.0244       0.935
+ C4 Strong status quo (small) Probability ZIP level  0.0506 0.108     -0.0378       0.729
+
+== GAM tests
+                        class                      outcome edf_xy_raw dev_expl_raw p_raw_surface edf_tt dev_expl_tt p_tt_smooth dev_expl_tt_xy edf_xy_beyond p_beyond_tt concurvity_xy
+               C1 Pragmatists ILR balance (Gaussian, main)     2.0004       0.0659        0.0000 1.0002      0.0420      0.0001         0.0699        2.0003      0.0048        0.3552
+               C1 Pragmatists      ILR balance, eps = 1e-3     2.0003       0.0541        0.0000 1.0003      0.0374      0.0002         0.0702        2.0006      0.0121        0.3552
+               C1 Pragmatists  Probability (quasibinomial)     2.0001       0.0700        0.0000 1.9875      0.0813      0.0000         0.0896        2.0000      0.1566        0.3552
+         C2 Environmentalists ILR balance (Gaussian, main)     2.0009       0.0371        0.0010 1.0002      0.0428      0.0001         0.0462        2.0006      0.5257        0.3552
+         C2 Environmentalists      ILR balance, eps = 1e-3     2.0004       0.0578        0.0000 1.0001      0.0583      0.0000         0.0605        2.0000      0.6505        0.3552
+         C2 Environmentalists  Probability (quasibinomial)     2.0000       0.0957        0.0000 1.0000      0.1022      0.0000         0.1075        2.0000      0.3139        0.3552
+                C3 Status quo ILR balance (Gaussian, main)     2.0003       0.0081        0.2277 1.0002      0.0074      0.1002         0.0118        2.0006      0.4467        0.3552
+                C3 Status quo      ILR balance, eps = 1e-3     2.0005       0.0087        0.2067 1.0000      0.0090      0.0699         0.0145        2.0004      0.3632        0.3552
+                C3 Status quo  Probability (quasibinomial)     2.0001       0.0272        0.0082 1.0000      0.0351      0.0035         0.0426        2.0000      0.2528        0.3552
+ C4 Strong status quo (small) ILR balance (Gaussian, main)     2.0004       0.0201        0.0251 1.0002      0.0305      0.0008         0.0624        2.0006      0.0023        0.3552
+ C4 Strong status quo (small)      ILR balance, eps = 1e-3     2.0004       0.0372        0.0010 1.0002      0.0497      0.0000         0.0799        2.0001      0.0029        0.3552
+ C4 Strong status quo (small)  Probability (quasibinomial)    33.4768       0.3379        0.0020 6.8607      0.1187      0.0168         0.3150       29.2609      0.0819        0.3552
+
+== Simulation null from the fitted LCM (main weights)
+                        class     outcome  I_obs I_null_mean I_null_95 p_model
+               C1 Pragmatists Probability 0.0727      0.0764    0.1286   0.519
+         C2 Environmentalists Probability 0.0754      0.0895    0.1204   0.763
+                C3 Status quo Probability 0.0247      0.0351    0.0730   0.667
+ C4 Strong status quo (small) Probability 0.0318      0.0320    0.0886   0.473
+               C1 Pragmatists ILR balance 0.0434      0.0496    0.1036   0.565
+         C2 Environmentalists ILR balance 0.0503      0.0450    0.0776   0.386
+                C3 Status quo ILR balance 0.0166      0.0194    0.0497   0.566
+ C4 Strong status quo (small) ILR balance 0.0351      0.0273    0.0713   0.365

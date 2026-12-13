@@ -1,0 +1,13 @@
+"class","model","moran_I_resid","p_value"
+"C1 Pragmatists","xy",-0.0156,0.712
+"C1 Pragmatists","tt",-0.0082,0.58
+"C1 Pragmatists","tt_plus_xy",-0.0082,0.567
+"C2 Environmentalists","xy",0.0105,0.237
+"C2 Environmentalists","tt",0.0131,0.203
+"C2 Environmentalists","tt_plus_xy",0.0125,0.248
+"C3 Status quo","xy",0.0108,0.249
+"C3 Status quo","tt",0.0113,0.269
+"C3 Status quo","tt_plus_xy",0.0031,0.385
+"C4 Strong status quo (small)","xy",0.0162,0.214
+"C4 Strong status quo (small)","tt",0.0191,0.168
+"C4 Strong status quo (small)","tt_plus_xy",0.0137,0.221

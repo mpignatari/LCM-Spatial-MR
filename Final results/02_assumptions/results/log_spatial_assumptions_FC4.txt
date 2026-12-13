@@ -1,0 +1,74 @@
+Respondents: 366  classes: 4 
+
+spTest not available: A3 skipped (A1 and A2 still answer the isotropy question).
+
+== A1. Directional semivariance at lags < 60 km, relative to omnidirectional (1 = isotropic)
+                        class   outcome   N-S NE-SW   E-W NW-SE max_min_ratio
+               C1 Pragmatists beyond_tt 1.049 0.963 1.006 0.992         1.089
+         C2 Environmentalists beyond_tt 1.011 0.939 0.974 1.070         1.139
+                C3 Status quo beyond_tt 1.054 0.908 0.983 1.057         1.164
+ C4 Strong status quo (small) beyond_tt 0.966 0.961 1.002 1.062         1.104
+               C1 Pragmatists       raw 1.050 0.966 1.003 0.989         1.087
+         C2 Environmentalists       raw 1.013 0.940 0.974 1.068         1.136
+                C3 Status quo       raw 1.055 0.909 0.984 1.056         1.163
+ C4 Strong status quo (small)       raw 0.968 0.961 1.001 1.062         1.104
+
+== A2. Thin plate (isotropic) vs tensor te(x,y) (anisotropic): dAIC > 0 -> isotropic thin plate preferred
+                        class     model AIC_thinplate AIC_tensor dAIC_tensor_minus_tp edf_thinplate edf_tensor
+               C1 Pragmatists       raw       1885.74    1887.56                 1.82             2          3
+               C1 Pragmatists beyond_tt       1886.18    1888.16                 1.98             3          4
+         C2 Environmentalists       raw       2282.95    2284.95                 2.00             2          3
+         C2 Environmentalists beyond_tt       2281.47    2283.31                 1.83             3          4
+                C3 Status quo       raw       2101.61    2103.43                 1.82             2          3
+                C3 Status quo beyond_tt       2102.25    2104.22                 1.97             3          4
+ C4 Strong status quo (small)       raw       2189.00    2190.53                 1.53             2          3
+ C4 Strong status quo (small) beyond_tt       2174.84    2176.79                 1.95             3          4
+
+== B1. Basis dimension check (k-index < 1 with small p -> k may be too low)
+                        class      model smooth k_prime edf k_index p_value
+               C1 Pragmatists         xy s(x,y)      79   2   1.013  0.5400
+               C1 Pragmatists         tt  s(tt)       9   1   0.994  0.3950
+               C1 Pragmatists tt_plus_xy  s(tt)       9   1   0.993  0.4175
+               C1 Pragmatists tt_plus_xy s(x,y)      79   2   1.010  0.5875
+         C2 Environmentalists         xy s(x,y)      79   2   0.991  0.4000
+         C2 Environmentalists         tt  s(tt)       9   1   1.024  0.6725
+         C2 Environmentalists tt_plus_xy  s(tt)       9   1   1.029  0.7100
+         C2 Environmentalists tt_plus_xy s(x,y)      79   2   0.994  0.3750
+                C3 Status quo         xy s(x,y)      79   2   0.960  0.1375
+                C3 Status quo         tt  s(tt)       9   1   1.038  0.7625
+                C3 Status quo tt_plus_xy  s(tt)       9   1   1.044  0.7525
+                C3 Status quo tt_plus_xy s(x,y)      79   2   0.966  0.1425
+ C4 Strong status quo (small)         xy s(x,y)      79   2   0.987  0.3550
+ C4 Strong status quo (small)         tt  s(tt)       9   1   0.982  0.3625
+ C4 Strong status quo (small) tt_plus_xy  s(tt)       9   1   0.995  0.4400
+ C4 Strong status quo (small) tt_plus_xy s(x,y)      79   2   1.006  0.5400
+
+== B2. Moran's I of GAM residuals (main k-NN weights)
+                        class      model moran_I_resid p_value
+               C1 Pragmatists         xy       -0.0156   0.712
+               C1 Pragmatists         tt       -0.0082   0.580
+               C1 Pragmatists tt_plus_xy       -0.0082   0.567
+         C2 Environmentalists         xy        0.0105   0.237
+         C2 Environmentalists         tt        0.0131   0.203
+         C2 Environmentalists tt_plus_xy        0.0125   0.248
+                C3 Status quo         xy        0.0108   0.249
+                C3 Status quo         tt        0.0113   0.269
+                C3 Status quo tt_plus_xy        0.0031   0.385
+ C4 Strong status quo (small)         xy        0.0162   0.214
+ C4 Strong status quo (small)         tt        0.0191   0.168
+ C4 Strong status quo (small) tt_plus_xy        0.0137   0.221
+
+== B3. Concurvity of s(x,y) with s(tt) in s(tt) + s(x,y)
+                        class  measure s_xy_vs_s_tt
+               C1 Pragmatists    worst        1.000
+               C1 Pragmatists observed        0.998
+               C1 Pragmatists estimate        0.998
+         C2 Environmentalists    worst        1.000
+         C2 Environmentalists observed        0.998
+         C2 Environmentalists estimate        0.998
+                C3 Status quo    worst        1.000
+                C3 Status quo observed        0.998
+                C3 Status quo estimate        0.998
+ C4 Strong status quo (small)    worst        1.000
+ C4 Strong status quo (small) observed        0.998
+ C4 Strong status quo (small) estimate        0.998

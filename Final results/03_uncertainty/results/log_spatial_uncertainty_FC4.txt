@@ -1,0 +1,59 @@
+Respondents located: 366  draws: 500 
+Check vs step 01 posteriors (max abs diff): 0 
+Main weights k: 8 
+draw 50 of 500  elapsed: 2.2 min
+draw 100 of 500  elapsed: 4.3 min
+draw 150 of 500  elapsed: 6.8 min
+draw 200 of 500  elapsed: 9.6 min
+draw 250 of 500  elapsed: 12.3 min
+draw 300 of 500  elapsed: 15.1 min
+draw 350 of 500  elapsed: 17.9 min
+draw 400 of 500  elapsed: 20.7 min
+draw 450 of 500  elapsed: 23.9 min
+draw 500 of 500  elapsed: 26.7 min
+
+Mean SD of respondent class probabilities across draws: 0.127 0.115 0.06 0.058 
+
+== Moran's I with LCM uncertainty (Rubin's rules; one-sided p, H1: positive autocorrelation)
+                        class            test I_point I_pooled se_total share_between p_pooled
+               C1 Pragmatists       Moran raw  0.0434   0.0454   0.0352        0.5810   0.0860
+               C1 Pragmatists Moran beyond tt -0.0196  -0.0162   0.0247        0.1493   0.7072
+         C2 Environmentalists       Moran raw  0.0503   0.0494   0.0333        0.5295   0.0587
+         C2 Environmentalists Moran beyond tt  0.0131   0.0098   0.0235        0.0566   0.2972
+                C3 Status quo       Moran raw  0.0166   0.0201   0.0276        0.3175   0.2042
+                C3 Status quo Moran beyond tt  0.0113   0.0094   0.0235        0.0561   0.3019
+ C4 Strong status quo (small)       Moran raw  0.0351   0.0343   0.0305        0.4421   0.1125
+ C4 Strong status quo (small) Moran beyond tt  0.0071   0.0086   0.0254        0.1976   0.3273
+
+== GAM test s(tt) vs s(tt)+s(x,y) with LCM uncertainty (D2 pooled p; distribution of p over draws)
+                        class                       test p_point     D2    df1        df2   p_D2 p_median share_p_lt_05 share_p_lt_10
+               C1 Pragmatists GAM s(x,y) beyond tt (ILR)  0.0048 0.6860 2.0368   1224.094 0.5063   0.0123         0.756         0.770
+         C2 Environmentalists GAM s(x,y) beyond tt (ILR)  0.5257 0.4800 2.0012  34545.840 0.6189   0.5789         0.004         0.014
+                C3 Status quo GAM s(x,y) beyond tt (ILR)  0.4467 0.7887 2.0009 288076.169 0.4545   0.4257         0.000         0.000
+ C4 Strong status quo (small) GAM s(x,y) beyond tt (ILR)  0.0023 2.2804 2.0008   2249.629 0.1025   0.0051         0.904         0.924
+
+== Class-specific WTP (USD) with 95% Krinsky-Robb intervals
+                        class                  attribute       WTP    median      lo95      hi95
+               C1 Pragmatists           Status quo (ASC) -475.9434 -475.2418 -645.3655 -331.5932
+               C1 Pragmatists Marine reserves (per unit)    1.5196    1.6156    0.2176    3.0005
+               C1 Pragmatists            Jobs (per unit)    0.9414    0.9532    0.6519    1.3403
+               C1 Pragmatists          Carbon (per unit)    3.1012    3.1124    1.7750    4.5020
+         C2 Environmentalists           Status quo (ASC) -362.0686 -365.1555 -581.1648 -178.1012
+         C2 Environmentalists Marine reserves (per unit)    8.2565    8.1019    4.6179   12.0833
+         C2 Environmentalists            Jobs (per unit)    0.6197    0.6269    0.2321    1.0583
+         C2 Environmentalists          Carbon (per unit)    8.0356    7.9864    4.9802   11.7306
+                C3 Status quo           Status quo (ASC)  454.9730  459.1660  264.3646  704.0922
+                C3 Status quo Marine reserves (per unit)    1.5344    1.2421   -2.4174    5.4183
+                C3 Status quo            Jobs (per unit)    0.9342    0.9134    0.1778    1.7185
+                C3 Status quo          Carbon (per unit)   -4.3193   -4.3679   -8.9509   -0.1012
+ C4 Strong status quo (small)           Status quo (ASC) 1031.3524 1039.0516  350.8983 1847.6652
+ C4 Strong status quo (small) Marine reserves (per unit)   22.3708   22.7160    7.2838   41.1626
+ C4 Strong status quo (small)            Jobs (per unit)    4.8544    4.8680    1.6378    8.6656
+ C4 Strong status quo (small)          Carbon (per unit)  -12.5174  -12.1668  -30.2672    8.2396
+
+== Class shares (mean posterior) with 95% intervals
+                        class  share   lo95   hi95
+               C1 Pragmatists 0.4603 0.3283 0.5707
+         C2 Environmentalists 0.2682 0.1683 0.3929
+                C3 Status quo 0.1974 0.1373 0.2393
+ C4 Strong status quo (small) 0.0742 0.0403 0.1643

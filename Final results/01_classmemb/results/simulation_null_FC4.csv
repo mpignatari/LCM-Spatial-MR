@@ -1,0 +1,9 @@
+"class","outcome","I_obs","I_null_mean","I_null_95","p_model"
+"C1 Pragmatists","Probability",0.0727,0.0764,0.1286,0.519
+"C2 Environmentalists","Probability",0.0754,0.0895,0.1204,0.763
+"C3 Status quo","Probability",0.0247,0.0351,0.073,0.667
+"C4 Strong status quo (small)","Probability",0.0318,0.032,0.0886,0.473
+"C1 Pragmatists","ILR balance",0.0434,0.0496,0.1036,0.565
+"C2 Environmentalists","ILR balance",0.0503,0.045,0.0776,0.386
+"C3 Status quo","ILR balance",0.0166,0.0194,0.0497,0.566
+"C4 Strong status quo (small)","ILR balance",0.0351,0.0273,0.0713,0.365

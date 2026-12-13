@@ -1,0 +1,9 @@
+"class","test","I_point","I_pooled","se_total","share_between","p_pooled"
+"C1 Pragmatists","Moran raw",0.0434,0.0454,0.0352,0.581,0.086
+"C1 Pragmatists","Moran beyond tt",-0.0196,-0.0162,0.0247,0.1493,0.7072
+"C2 Environmentalists","Moran raw",0.0503,0.0494,0.0333,0.5295,0.0587
+"C2 Environmentalists","Moran beyond tt",0.0131,0.0098,0.0235,0.0566,0.2972
+"C3 Status quo","Moran raw",0.0166,0.0201,0.0276,0.3175,0.2042
+"C3 Status quo","Moran beyond tt",0.0113,0.0094,0.0235,0.0561,0.3019
+"C4 Strong status quo (small)","Moran raw",0.0351,0.0343,0.0305,0.4421,0.1125
+"C4 Strong status quo (small)","Moran beyond tt",0.0071,0.0086,0.0254,0.1976,0.3273

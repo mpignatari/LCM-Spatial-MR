@@ -1,0 +1,14 @@
+Respondents: 366  in shapefile ZIPs: 366  ZIPs with respondents: 144 of 429 
+Oregon population in shapefile: 4,335,082 
+
+Sample vs population by distance to the coast:
+ distance_to_coast population respondents pop_share samp_share ratio
+           0-25 km     212884          25     0.049      0.068  1.39
+          25-50 km      92327           4     0.021      0.011  0.51
+         50-100 km    2119867         191     0.489      0.522  1.07
+        100-200 km    1384762         110     0.319      0.301  0.94
+          > 200 km     525242          36     0.121      0.098  0.81
+
+Chi-square goodness of fit (sample distribution = population distribution): X2 = 7.38  df = 4  p = 0.117 
+Spearman correlation, respondents vs population across ZIPs: rho = 0.726  p = 1.57e-71 
+Mean distance to coast: population-weighted 115.6 km; sample 109.4 km

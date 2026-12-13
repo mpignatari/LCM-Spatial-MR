@@ -1,0 +1,33 @@
+Respondents: 366  classes: 4  draws used: 500 
+Grid cells: 2657  masked (> 50 km from a respondent): 997 
+
+Map model (fractional multinomial logit, reference = C1 Pragmatists; east/north per 100 km):
+                        class      term estimate robust_se      z
+         C2 Environmentalists intercept   -0.707     0.098  -7.20
+         C2 Environmentalists      east   -1.037     0.187  -5.56
+         C2 Environmentalists     north    0.762     0.120   6.32
+                C3 Status quo intercept   -0.905     0.136  -6.66
+                C3 Status quo      east   -0.814     0.281  -2.89
+                C3 Status quo     north    0.384     0.151   2.54
+ C4 Strong status quo (small) intercept   -1.900     0.187 -10.16
+ C4 Strong status quo (small)      east   -0.085     0.153  -0.55
+ C4 Strong status quo (small)     north   -0.281     0.164  -1.72
+draw 50 of 500  elapsed: 0.1 min
+draw 100 of 500  elapsed: 0.1 min
+draw 150 of 500  elapsed: 0.2 min
+draw 200 of 500  elapsed: 0.3 min
+draw 250 of 500  elapsed: 0.3 min
+draw 300 of 500  elapsed: 0.4 min
+draw 350 of 500  elapsed: 0.4 min
+draw 400 of 500  elapsed: 0.5 min
+draw 450 of 500  elapsed: 0.5 min
+draw 500 of 500  elapsed: 0.6 min
+
+Point-estimate surface: share of cells by dominant class (unmasked):
+
+              C1 Pragmatists         C2 Environmentalists                C3 Status quo C4 Strong status quo (small) 
+                       0.875                        0.122                        0.003                        0.000 
+Agreement on dominant class over draws (unmasked cells): median 0.98  share of cells with agreement >= .8: 0.83 
+SD of mapped probabilities (unmasked cells), median by class: 0.082 0.066 0.045 0.049 
+
+Maps written to results 
